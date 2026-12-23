@@ -46,12 +46,17 @@
 <br><br>
 <div style="display:flex; flex-wrap:wrap; gap:16px; margin:12px 0 24px;">
   <figure style="margin:0 0 24px;">
+    <a href="https://luma.com/17rmarif" style="display:flex; gap:8px; max-width:540px;">
+      <img src="/assets/img/events/neurips2026_networking_organisers.jpg" alt="Organisers of the NUS networking session at NeurIPS 2026" style="flex:1; min-width:0; height:160px; object-fit:cover; object-position:50% 65%; border-radius:8px;">
+      <img src="/assets/img/events/neurips2026_networking_panel.jpg" alt="Panel session on the journey from PhD to Professor" style="flex:1; min-width:0; height:160px; object-fit:cover; object-position:50% 47%; border-radius:8px;">
+      <img src="/assets/img/events/neurips2026_networking_chat.jpg" alt="Attendees chatting at the networking session in Sydney" style="flex:1; min-width:0; height:160px; object-fit:cover; object-position:50% 60%; border-radius:8px;">
+    </a>
     <figcaption style="margin-top:6px; font-size:0.9em;">
-      <a href="https://www.linkedin.com/feed/update/urn:li:activity:7538790446043422720/">
+      <a href="https://luma.com/17rmarif"><br>
       NUS School of Computing Networking Session @ NeurIPS 2026.
     </a>
     <br>
-    This invite-only networking session was held in Sydney on 10 December 2026, during the Conference on Neural Information Processing Systems. I co-hosted it with Lynn Wong for PhD candidates, postdocs, and prospective faculty to meet NUS faculty and discuss research directions, academic careers, and life as a researcher in Singapore.
+    Lynn Wong, Assoc. Prof. Bryan Low, and I organised another edition of our networking session, this time in Sydney during the Conference on Neural Information Processing Systems in 2026. It brought together researchers interested in career opportunities at NUS, over satay and chicken wings for a little taste of Singapore. I moderated the panel session "From PhD to Professor", where Asst. Prof. Tan Zhi-Xuan, Asst. Prof. Anji Liu, and Asst. Prof. Ling Chun Kai shared their experiences of becoming assistant professors, building their research groups, recruiting their first students, and balancing teaching with research. Attendees also spent the afternoon chatting with students and researchers from our research group about life at NUS. (<a href="https://www.linkedin.com/feed/update/urn:li:activity:7538790446043422720/">LinkedIn post</a>)
     </figcaption>
   </figure>
 </div>
@@ -68,7 +73,7 @@
       Singapore Booth @ NeurIPS 2026: AI for the Public Good, for Singapore and the World.
     </a>
     <br>
-    I was at the Singapore booth at NeurIPS 2026 in Sydney, where we shared AI research and opportunities in Singapore with the international AI community. The booth brought together government agencies, research platforms, and universities from across Singapore's AI ecosystem, including AI Singapore and NUS.
+    I was at the Singapore booth at NeurIPS 2026 in Sydney, representing AI Singapore, where we shared AI research and opportunities in Singapore with the international AI community. The booth brought together government agencies, research platforms, and universities from across Singapore's AI ecosystem, including AI Singapore and NUS.
     </figcaption>
   </figure>
 </div>
